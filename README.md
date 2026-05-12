@@ -40,12 +40,12 @@ Where:
 
 The Turing Machine is defined as a 7-tuple $M = (Q, \Sigma, \Gamma, \delta, q_0, q_{accept}, q_{reject})$:
 
-- **State Set ($Q$)**: $Q = \{q_0, q_1, q_2, q_3, q_4, q_5, q_6, q_7, q_{accept}, q_{reject}\}$
+- **State Set ($Q$)**: $Q = \{q_0, q_1, q_2, q_3, q_4, q_5, q_6, q_7, q_{\text{accept}}, q_{\text{reject}}\}$
 - **Input Alphabet ($\Sigma$)**: $\Sigma = \{0-9, A-Z\}$
-- **Tape Alphabet ($\Gamma$)**: $\Gamma = \{0-9, A-Z, \_\}$ (where `_` is the blank symbol)
+- **Tape Alphabet ($\Gamma$)**: $\Gamma = \{0-9, A-Z, \text{\_}\}$ (where `_` is the blank symbol)
 - **Start State**: $q_0$
-- **Accept State**: $q_{accept}$
-- **Reject State**: $q_{reject}$
+- **Accept State**: $q_{\text{accept}}$
+- **Reject State**: $q_{\text{reject}}$
 - **Transition Function ($\delta$)**: Described in Section 5.
 
 ## Description of the States
