@@ -75,7 +75,7 @@ The Turing Machine advances from left to right, checking one symbol at a time. T
 | $q_5$         | Digit (0-9)      | Same         |       R        | $q_6$        |
 | $q_6$         | Digit (0-9)      | Same         |       R        | $q_7$        |
 | $q_7$         | Blank (`_`)      | Same         |       R        | $q_{accept}$ |
-| *Any $q_i$*   | *Invalid Symbol* | Same         |       R        | $q_{reject}$ |
+| *Any* $q_i$   | *Invalid Symbol* | Same         |       R        | $q_{reject}$ |
 
 ## State Transition Diagram
 
